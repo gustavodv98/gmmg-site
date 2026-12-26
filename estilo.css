@@ -83,7 +83,8 @@ h3 { font-size: 28px; line-height: 1; }
 .acoes { display: flex; flex-wrap: wrap; gap: 12px; }
 .abertura .garantias { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 26px; font-size: 14px; font-weight: 600; color: rgba(245, 240, 228, .75); }
 .abertura .garantias li::before { content: "✓"; color: var(--verde); margin-right: 8px; font-weight: 700; }
-.foto-abertura { position: relative; border-radius: var(--raio); overflow: hidden; aspect-ratio: 4 / 5; max-height: 640px; background: var(--grafite-800); }
+.foto-abertura { position: relative; border-radius: var(--raio); overflow: hidden; aspect-ratio: 4 / 5; background: var(--grafite-800); }
+@media (min-width: 560px) and (max-width: 859px) { .foto-abertura { aspect-ratio: 4 / 3; } }
 .foto-abertura img { width: 100%; height: 100%; object-fit: cover; }
 .foto-abertura .rolo { position: absolute; inset: 0 auto 0 0; width: 100%; background: var(--grafite-950); transform-origin: right center; pointer-events: none; display: none; }
 .selo { position: absolute; left: 14px; bottom: 14px; background: var(--tinta); color: var(--papel); font-size: 13px; font-weight: 600; padding: 8px 12px; border-radius: 6px; border-left: 4px solid var(--verde); }
